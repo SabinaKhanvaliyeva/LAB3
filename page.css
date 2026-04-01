@@ -1,0 +1,16 @@
+.card{
+    background-color: aquamarine;
+    text-align: center;
+    width: 500px;
+    height: 200px;
+    border-radius: 20px;
+
+}
+h2{
+    padding-left: 20px;
+    padding-top: 30px;
+}
+h5{
+    padding-left: 30px;
+    padding-top: 30px;
+}
